@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Flowchart Generator from Text",
+  "description": "An application that takes text input and uses the Gemini API to generate a structured flowchart or mind map, visualizing the key points and relationships within the text.",
+  "requestFramePermissions": []
+}
